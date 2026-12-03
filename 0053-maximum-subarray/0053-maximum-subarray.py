@@ -1,10 +1,8 @@
 class Solution(object):
     def maxSubArray(self, nums):
-        res=0
-        current_sum=nums[0]
-        max_sum=nums[0]
+        max_s=nums[0]
+        sub=nums[0]
         for i in range(1,len(nums)):
-            current_sum=max(nums[i],nums[i]+current_sum)
-            max_sum=max(max_sum,current_sum)
-        return max_sum
-        
+            max_s=max(nums[i],max_s+nums[i])
+            sub=max(sub,max_s)
+        return sub

@@ -7,4 +7,5 @@ class Solution(object):
                 return [a[b],i]
             else:
                 a[nums[i]]=i
+        return -1
         
